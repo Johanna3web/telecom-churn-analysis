@@ -1,0 +1,1 @@
+\copy raw.telco_churn FROM 'data/telco_churn.csv' WITH (FORMAT csv, HEADER true)

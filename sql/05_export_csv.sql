@@ -1,0 +1,1 @@
+\copy (SELECT *, churned::int AS churn_flag FROM clean.customers) TO 'exports/churn_customers.csv' WITH (FORMAT csv, HEADER true)
