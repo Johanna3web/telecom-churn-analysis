@@ -2,6 +2,7 @@
 
 **Data:** Telco Customer Churn sample dataset (Kaggle, IBM sample data): 7,043 customers, 21 columns.
 **Tools:** PostgreSQL 18, SQL, Tableau Public, Git.
+**Dashboard:** [View on Tableau Public](https://public.tableau.com/views/TelecomCustomerChurnAnalysis_17985535443840/ChurnDashboard)
 **Method:** ELT. The raw CSV was loaded unchanged into a `raw` schema, then cleaned with SQL into a typed `clean` schema. All analysis queries run on the clean table.
 
 ## Headline
